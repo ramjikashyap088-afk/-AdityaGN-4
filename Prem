@@ -1,0 +1,19 @@
+# Aditya AI Clips — Prototype Repo
+
+This repository contains a ready-to-deploy prototype for Aditya AI Clips (text/image → short video). Files included:
+
+- public/index.html — frontend single-page app (form to submit prompt, image, email)
+- server.js — Node.js + Express prototype server that calls Replicate, uploads to S3, and serves job status
+- package.json — Node dependencies
+- .env.example — environment variables required
+- README.md — this file
+
+Quick deploy (Render)
+1. Create a new GitHub repo and push these files.
+2. Sign up on https://render.com and create a new Web Service connected to your GitHub repo.
+3. Set Build Command: `npm install`
+4. Set Start Command: `npm start`
+5. Add environment variables in Render from `.env.example`.
+6. Deploy. Visit your Render URL and open the site.
+
+Notes: Use Replicate API token and a model version. For storage use S3 or Cloudflare R2 and set `S3_BASE_URL` accordingly.
